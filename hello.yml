@@ -1,0 +1,21 @@
+#workflow [No identation is required for naming workflow]
+#should have Name
+name: Hello
+on: 
+  workflow_dispatch:
+
+#Jobs tell what the workflow should do, there can be one or more than one job,hence we write jobs
+#jobs is an object so needs identation
+#jobs
+#should be inside the workflow
+jobs: 
+  say-hello: ubuntu-latest
+# Creates a Ephermal container with ubuntu running
+steps:
+ - name: say hello to everyone
+  run: echo "Hello Dosto"
+#steps
+#should be inside the jobs
+
+#actions
+#should be inside the steps
