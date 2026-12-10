@@ -2,7 +2,7 @@
 #should have Name
 name: Hello
 on: 
-  workflow_dispatch:
+  workflow_dispatch
 
 #Jobs tell what the workflow should do, there can be one or more than one job,hence we write jobs
 #jobs is an object so needs identation
